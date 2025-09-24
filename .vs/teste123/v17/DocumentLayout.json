@@ -1,0 +1,117 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\lab1060\\Desktop\\Karina Jefferson\\C#\\teste123\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{7BC3F9B8-E914-4D2C-AC73-A17C77022D04}|teste123.csproj|c:\\users\\lab1060\\desktop\\karina jefferson\\c#\\teste123\\produto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{7BC3F9B8-E914-4D2C-AC73-A17C77022D04}|teste123.csproj|solutionrelative:produto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7BC3F9B8-E914-4D2C-AC73-A17C77022D04}|teste123.csproj|C:\\Users\\lab1060\\Desktop\\Karina Jefferson\\C#\\teste123\\nf.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{7BC3F9B8-E914-4D2C-AC73-A17C77022D04}|teste123.csproj|solutionrelative:nf.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7BC3F9B8-E914-4D2C-AC73-A17C77022D04}|teste123.csproj|C:\\Users\\lab1060\\Desktop\\Karina Jefferson\\C#\\teste123\\fornecedor.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{7BC3F9B8-E914-4D2C-AC73-A17C77022D04}|teste123.csproj|solutionrelative:fornecedor.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7BC3F9B8-E914-4D2C-AC73-A17C77022D04}|teste123.csproj|C:\\Users\\lab1060\\Desktop\\Karina Jefferson\\C#\\teste123\\cliente.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{7BC3F9B8-E914-4D2C-AC73-A17C77022D04}|teste123.csproj|solutionrelative:cliente.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7BC3F9B8-E914-4D2C-AC73-A17C77022D04}|teste123.csproj|C:\\Users\\lab1060\\Desktop\\Karina Jefferson\\C#\\teste123\\pessoa.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{7BC3F9B8-E914-4D2C-AC73-A17C77022D04}|teste123.csproj|solutionrelative:pessoa.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7BC3F9B8-E914-4D2C-AC73-A17C77022D04}|teste123.csproj|C:\\Users\\lab1060\\Desktop\\Karina Jefferson\\C#\\teste123\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{7BC3F9B8-E914-4D2C-AC73-A17C77022D04}|teste123.csproj|solutionrelative:program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 0,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "produto.cs",
+              "DocumentMoniker": "C:\\Users\\lab1060\\Desktop\\Karina Jefferson\\C#\\teste123\\produto.cs",
+              "RelativeDocumentMoniker": "produto.cs",
+              "ToolTip": "C:\\Users\\lab1060\\Desktop\\Karina Jefferson\\C#\\teste123\\produto.cs",
+              "RelativeToolTip": "produto.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAAAbAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-24T20:35:59.074Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "NF.cs",
+              "DocumentMoniker": "C:\\Users\\lab1060\\Desktop\\Karina Jefferson\\C#\\teste123\\NF.cs",
+              "RelativeDocumentMoniker": "NF.cs",
+              "ToolTip": "C:\\Users\\lab1060\\Desktop\\Karina Jefferson\\C#\\teste123\\NF.cs",
+              "RelativeToolTip": "NF.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABEAAAAdAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-24T20:32:53.472Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "fornecedor.cs",
+              "DocumentMoniker": "C:\\Users\\lab1060\\Desktop\\Karina Jefferson\\C#\\teste123\\fornecedor.cs",
+              "RelativeDocumentMoniker": "fornecedor.cs",
+              "ToolTip": "C:\\Users\\lab1060\\Desktop\\Karina Jefferson\\C#\\teste123\\fornecedor.cs",
+              "RelativeToolTip": "fornecedor.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABIAAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-24T20:29:53.607Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "Cliente.cs",
+              "DocumentMoniker": "C:\\Users\\lab1060\\Desktop\\Karina Jefferson\\C#\\teste123\\Cliente.cs",
+              "RelativeDocumentMoniker": "Cliente.cs",
+              "ToolTip": "C:\\Users\\lab1060\\Desktop\\Karina Jefferson\\C#\\teste123\\Cliente.cs",
+              "RelativeToolTip": "Cliente.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABMAAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-24T20:27:10.948Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "Pessoa.cs",
+              "DocumentMoniker": "C:\\Users\\lab1060\\Desktop\\Karina Jefferson\\C#\\teste123\\Pessoa.cs",
+              "RelativeDocumentMoniker": "Pessoa.cs",
+              "ToolTip": "C:\\Users\\lab1060\\Desktop\\Karina Jefferson\\C#\\teste123\\Pessoa.cs",
+              "RelativeToolTip": "Pessoa.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA8AAAAcAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-24T20:24:51.057Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\lab1060\\Desktop\\Karina Jefferson\\C#\\teste123\\Program.cs",
+              "RelativeDocumentMoniker": "Program.cs",
+              "ToolTip": "C:\\Users\\lab1060\\Desktop\\Karina Jefferson\\C#\\teste123\\Program.cs",
+              "RelativeToolTip": "Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-24T20:24:39.328Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

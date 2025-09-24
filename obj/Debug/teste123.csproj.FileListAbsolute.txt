@@ -1,0 +1,2 @@
+C:\Users\lab1060\Desktop\Karina Jefferson\C#\teste123\obj\Debug\teste123.csproj.AssemblyReference.cache
+C:\Users\lab1060\Desktop\Karina Jefferson\C#\teste123\obj\Debug\teste123.csproj.CoreCompileInputs.cache
